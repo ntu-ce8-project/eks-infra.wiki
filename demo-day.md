@@ -1,4 +1,4 @@
-# Checklist
+# Demo day checklist
 
 This checklist is used to ensure we have everything set up for the demo day.
 
