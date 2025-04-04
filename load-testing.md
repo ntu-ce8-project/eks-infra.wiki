@@ -1,3 +1,5 @@
+# Load testing 
+
 We use Locust to run load testing on the shop to stress test its performance under load.
 
 <img width="1441" alt="image" src="https://github.com/user-attachments/assets/64300f95-81d5-4a35-8794-425909f97eed" />
