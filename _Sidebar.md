@@ -4,3 +4,4 @@
 1. [Shop](https://github.com/ntu-ce8-project/eks-infra/wiki/shop)
 1. [Certificate issuers](https://github.com/ntu-ce8-project/eks-infra/wiki/certificates)
 1. [Load testing](https://github.com/ntu-ce8-project/eks-infra/wiki/load-testing)
+1. [Monitoring](https://github.com/ntu-ce8-project/eks-infra/wiki/monitoring)
