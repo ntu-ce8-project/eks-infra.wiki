@@ -1,3 +1,5 @@
+# Ways of working
+
 ## Using GitHub issues
 
 We work remotely and asynchronously with differing schedules. To keep each other updated on what we are working on we use GitHub issues to track tasks and bugs that need to be completed. Someone can open an issue, describe the problem, and another member of the team may pick up the task, complete it and commit the changes.
