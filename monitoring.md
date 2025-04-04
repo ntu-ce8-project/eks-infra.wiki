@@ -1,4 +1,4 @@
-# Cluster monitoring
+# Monitoring
 
 ## Capturing CPU and memory workloads for orders
 
