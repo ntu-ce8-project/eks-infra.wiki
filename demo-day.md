@@ -1,30 +1,44 @@
-# Demo day checklist
+# Demo day
+
+## Checklist
 
 This checklist is used to ensure we have everything set up for the demo day.
 
-## Deployment
+### Deployment
 
 - [x] [Trigger workflow](https://github.com/ntu-ce8-project/eks-infra/actions/workflows/cluster-creation.yml) to deploy the shop in production with a valid certificate
+- [x] Connect to the AWS EKS cluster
+- [x] Run dashboards k9s and Headlamp
 
-## Validate certificates
+### Validate certificates
 
 - [x] Make sure that we can visit the shop https://shop.sctp-sandbox.com
 - [x] Check that the certificate issued is valid and trusted
 
-## Health check 
+### Health check 
 
-- [x] Check the health of the application services https://shop.sctp-sandbox.com/topology 
+- [x] Check the health of the application services https://shop.sctp-sandbox.com/topology
+- [x] Run Uptime Kuma on the local machine
 - [x] Check status page (prod) http://localhost:3001/status/shop
 
-## Load testing 
+### Load testing 
 
-- [x] Make sure that we can visit the shop http://shop.sctp-sandbox.com
-- [x] Run load testing on `http` http://shop.sctp-sandbox.com
+- [x] Make sure that we can visit the shop `http` http://shop.sctp-sandbox.com
+- [x] Run load testing with Locust and k6 on `http` http://shop.sctp-sandbox.com
 
-## Monitoring
+### Monitoring
 
-- [ ] [WIP] Check that metrics are being captured in Grafana dashboard when load tested
+- [ ] [WIP] Check that metrics are being captured in Grafana Cloud dashboard when load tested
 
-## Autoscaling
+### Autoscaling
 
 - [ ] [WIP] Check that autoscaling is working when load tested
+
+## Showcase
+
+Items to showcase live on demo day. Fallback to screenshots if live demo fails.
+
+- Show k9s and Headlamp
+- Show the app
+- Show Grafana Cloud
+- Show load testing with data points and autoscaling
