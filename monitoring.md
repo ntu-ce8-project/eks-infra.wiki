@@ -1,5 +1,13 @@
 # Monitoring
 
+## Grafana dashboards
+
+<img width="2241" alt="image" src="https://github.com/user-attachments/assets/988c817d-c9c9-4ed0-b057-7de20f80d40d" />
+
+## Capturing tracing
+
+<img width="2242" alt="image" src="https://github.com/user-attachments/assets/125de164-a1b0-4302-8a35-7a4a413c6ecf" />
+
 ## Capturing CPU and memory workloads for orders
 
 <img width="2221" alt="Image" src="https://github.com/user-attachments/assets/49aadc36-ed84-4cff-8051-f1cfa92f5f8b" />
