@@ -4,9 +4,13 @@
 
 We use k6 because it integrates nicely with Grafana Cloud.
 
-<img width="1846" alt="image" src="https://github.com/user-attachments/assets/4b54af67-1326-417b-9dd6-820a69e2824f" />
-
 <img width="1841" alt="image" src="https://github.com/user-attachments/assets/c6655310-38ea-40aa-a4ab-4eac4626c4ac" />
+
+## Capturing results on Grafana dashboards
+
+We are able to see how the load affects the performance of the application.
+
+<img width="2240" alt="image" src="https://github.com/user-attachments/assets/17ff23d5-e07a-4796-ba91-030bb2697db6" />
 
 ## Locust
 
