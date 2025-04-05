@@ -1,3 +1,6 @@
+![Static Badge](https://img.shields.io/badge/GitHub_Actions-Workflows-blue?style=flat&logo=github&link=https%3A%2F%2Fgithub.com%2Fntu-ce8-project%2Feks-infra%2Factions%2Fworkflows%2Fcluster-creation.yml)
+
+
 ## Introduction
 
 **A microservices retail store on Kubernetes with observability**
