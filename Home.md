@@ -1,15 +1,5 @@
 # Capstone Project - CE8 Group 1
 
-![Static Badge](https://img.shields.io/badge/powered_by-kubernetes-blue?style=flat&logo=kubernetes&logoColor=white)
-![Static Badge](https://img.shields.io/badge/built_for-aws_eks-orange?style=flat&logo=amazonwebservices)
-
-![Static Badge](https://img.shields.io/badge/github_actions-workflows-lightgrey?style=flat&logo=github)
-![Static Badge](https://img.shields.io/badge/helm-charts-blue?style=flat&logo=helm)
-![Static Badge](https://img.shields.io/badge/iac-terraform-mediumpurple?style=flat&logo=terraform)
-
-![Static Badge](https://img.shields.io/badge/load_testing-k6-mediumpurple?style=flat&logo=k6)
-![Static Badge](https://img.shields.io/badge/dashboard-grafana_cloud-orange?style=flat&logo=grafana)
-
 ## Introduction
 
 **A microservices retail store on Kubernetes with observability**
