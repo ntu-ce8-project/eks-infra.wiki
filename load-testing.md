@@ -1,5 +1,13 @@
 # Load testing 
 
+## k6
+
+We use k6 because it integrates nicely with Grafana Cloud.
+
+<img width="1846" alt="image" src="https://github.com/user-attachments/assets/4b54af67-1326-417b-9dd6-820a69e2824f" />
+
+## Locust
+
 We use Locust to run load testing on the shop to stress test its performance under load.
 
 <img width="1441" alt="image" src="https://github.com/user-attachments/assets/64300f95-81d5-4a35-8794-425909f97eed" />
