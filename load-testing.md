@@ -14,7 +14,9 @@ We use Locust to run load testing on the shop to stress test its performance und
 
 <img width="1441" alt="image" src="https://github.com/user-attachments/assets/64300f95-81d5-4a35-8794-425909f97eed" />
 
-While in development, we use a fake certificate so running the tests against the https endpoint will result in an `SSLError`. Here you can see all the requests have failed. This is why load testing is done against the http endpoint instead.
+## Running tests on http endpoints
+
+While in development, we use a fake certificate so running the tests against the https endpoint will result in an `SSLError`. Here you can see all the requests have failed. This is why load testing is done against the http endpoint instead. Since the point is not to test the SSL certificates, there is no additional benefit to running tests on the https endpoints.
 
 <img width="1454" alt="image" src="https://github.com/user-attachments/assets/432d6ee7-7b97-43de-a9e9-40f5cd493a78" />
 
