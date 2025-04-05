@@ -10,6 +10,15 @@ We also use issues to communicate the progress we've made on features we are wor
 | -- | -- |
 | <img width="938" alt="image" src="https://github.com/user-attachments/assets/5c89f4f7-19ea-465b-a9e0-6c5fbf87edac" /> | <img width="940" alt="image" src="https://github.com/user-attachments/assets/8965137c-2078-41e2-81a2-bf14d79a716e" /> |
 
+## Kanban
+
 GitHub issues can also be viewed as a kanban so we know what features need to be worked on.
 
 <img width="1078" alt="image" src="https://github.com/user-attachments/assets/266e292e-8368-46cc-a4e0-8efaeefa2864" />
+
+## Milestones
+
+We define milestones to help ensure we are on track to completing the project objectives.
+
+<img width="1238" alt="image" src="https://github.com/user-attachments/assets/55eec106-6697-47b0-8866-2b57fe7b5885" />
+
