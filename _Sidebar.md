@@ -12,3 +12,6 @@
 1. [Alerts](https://github.com/ntu-ce8-project/eks-infra/wiki/alerts)
 1. [Ways of working](https://github.com/ntu-ce8-project/eks-infra/wiki/ways-of-working)
 1. [Appreciation](https://github.com/ntu-ce8-project/eks-infra/wiki/appreciation)
+
+Not completed yet:
+1. [Node limits in cluster](https://github.com/ntu-ce8-project/eks-infra/wiki/limits)
