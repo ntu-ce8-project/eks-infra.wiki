@@ -42,3 +42,25 @@ Items to showcase live on demo day. Fallback to screenshots if live demo fails.
 - Show the app
 - Show Grafana Cloud
 - Show load testing with data points and autoscaling
+
+## Demo of HPA
+
+Run this command to show the current replicas for the `ui`.
+
+```sh
+kubectl get hpa ui -n ui --watch
+```
+
+Generate load on the `ui`.
+
+```sh
+kubectl run load-generator \
+  --image=williamyeh/hey:latest \
+  --restart=Never -- -c 10 -q 5 -z 60m http://ui.ui.svc/home
+```
+
+Kill the load generator.
+
+```sh
+kubectl delete pod load-generator
+```
