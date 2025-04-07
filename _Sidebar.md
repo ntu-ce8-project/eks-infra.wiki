@@ -10,6 +10,7 @@
 1. [Load testing](https://github.com/ntu-ce8-project/eks-infra/wiki/load-testing)
 1. [Monitoring](https://github.com/ntu-ce8-project/eks-infra/wiki/monitoring)
 1. [Alerts](https://github.com/ntu-ce8-project/eks-infra/wiki/alerts)
+1. [Autoscaling](https://github.com/ntu-ce8-project/eks-infra/wiki/autoscaling)
 1. [Ways of working](https://github.com/ntu-ce8-project/eks-infra/wiki/ways-of-working)
 1. [Appreciation](https://github.com/ntu-ce8-project/eks-infra/wiki/appreciation)
 
