@@ -14,5 +14,9 @@
 1. [Ways of working](https://github.com/ntu-ce8-project/eks-infra/wiki/ways-of-working)
 1. [Appreciation](https://github.com/ntu-ce8-project/eks-infra/wiki/appreciation)
 
+## Architecture
+
+1. [Architecture for the online retail store](https://github.com/ntu-ce8-project/eks-infra/wiki/diagrams%E2%80%90shop)
+
 Not completed yet:
 1. [Node limits in cluster](https://github.com/ntu-ce8-project/eks-infra/wiki/limits)
