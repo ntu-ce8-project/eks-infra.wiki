@@ -1,22 +1,31 @@
 **Contents**
 
-1. [Home](https://github.com/ntu-ce8-project/eks-infra/wiki)
-1. [Demo day](https://github.com/ntu-ce8-project/eks-infra/wiki/demo-day)
+## Main
+
+1. [Introduction](https://github.com/ntu-ce8-project/eks-infra/wiki)
+
+## Infrastructure
+
 1. [Deployments](https://github.com/ntu-ce8-project/eks-infra/wiki/deployments)
-1. [Architecture](https://github.com/ntu-ce8-project/eks-infra/wiki/architecture)
-1. [Shop](https://github.com/ntu-ce8-project/eks-infra/wiki/shop)
 1. [Certificate issuers](https://github.com/ntu-ce8-project/eks-infra/wiki/certificates)
+1. [Not completed - Node limits in cluster](https://github.com/ntu-ce8-project/eks-infra/wiki/limits)
+1. [Architecture](https://github.com/ntu-ce8-project/eks-infra/wiki/architecture)
+
+## Application
+
+1. [Shop](https://github.com/ntu-ce8-project/eks-infra/wiki/shop)
+1. [Architecture](https://github.com/ntu-ce8-project/eks-infra/wiki/diagrams%E2%80%90shop)
+
+## Site Reliability Engineering
+
 1. [Status pages](https://github.com/ntu-ce8-project/eks-infra/wiki/status-page)
 1. [Load testing](https://github.com/ntu-ce8-project/eks-infra/wiki/load-testing)
 1. [Monitoring](https://github.com/ntu-ce8-project/eks-infra/wiki/monitoring)
 1. [Alerts](https://github.com/ntu-ce8-project/eks-infra/wiki/alerts)
 1. [Autoscaling](https://github.com/ntu-ce8-project/eks-infra/wiki/autoscaling)
+
+## Miscellaneous
+
+1. [Demo day](https://github.com/ntu-ce8-project/eks-infra/wiki/demo-day)
 1. [Ways of working](https://github.com/ntu-ce8-project/eks-infra/wiki/ways-of-working)
 1. [Appreciation](https://github.com/ntu-ce8-project/eks-infra/wiki/appreciation)
-
-## Architecture
-
-1. [Architecture for the online retail store](https://github.com/ntu-ce8-project/eks-infra/wiki/diagrams%E2%80%90shop)
-
-Not completed yet:
-1. [Node limits in cluster](https://github.com/ntu-ce8-project/eks-infra/wiki/limits)
