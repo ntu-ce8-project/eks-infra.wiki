@@ -1,18 +1,34 @@
 # Horizontal Pod Autoscaler (HPA)
 
-http://<service-name>.<namespace>.svc
+## Introduction
 
-http://ui.shop-staging.svc
+- We want to use a load generator from within the cluster to hit the shop's frontend.
+- Once the frontend is under load, the CPU and memory of the pods should start to increase.
+- We set a resource limit on the frontend application to only utilize up to 250m.
+- We set a CPU utilization percentage limit of 80% (200m) on the Horizontal Pod Autoscaler for the frontend.
+- We sit back, sip some tea, and watch the magic unfold.
 
-k exec netshoot -- curl http://ui.shop-staging.svc
+## Fully qualified domain name (FQDN)
 
-kubectl exec -it netshoot -n default -- bash
+Each service on the Kubernetes cluster has its own FQDN. This allows us to reach the pod from withint the cluster itself. The format for the FQDN is `http://<service-name>.<namespace>.svc`. Therefore, the frontend can be reached from `http://ui.shop-staging.svc` (in staging) or `http://ui.shop.svc` (in production).
 
+We can verify that it can be reached by running a `curl` command from a different pod.
+
+```sh
+kubectl exec netshoot -- curl http://ui.shop-staging.svc
+```
+
+## Running the load generator
+
+We are using `hey` to generate the load specifically on the shop's frontend.
+
+```sh
 kubectl run load-generator \
   --image=williamyeh/hey:latest \
   --restart=Never -- -c 10 -q 5 -z 60m http://ui.shop-staging.svc
+```
 
-Running `hey` load generator before imposing any resource limits. We see that the CPU usage is at 400m. It is steadily increasing
+Running `hey` load generator before imposing any resource limits. We see that the CPU usage is at 400m.
 
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/7906767c-28ea-478a-b7ac-27bdfdbef130" />
 
