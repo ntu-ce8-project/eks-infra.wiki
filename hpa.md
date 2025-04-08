@@ -18,7 +18,7 @@ kubectl run load-generator \
   --restart=Never -- -c 10 -q 5 -z 60m http://ui.shop-staging.svc
 ```
 
-Watch the magic unfold.
+Watch the magic unfold. 🦄
 
 ## Introduction
 
