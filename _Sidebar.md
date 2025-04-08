@@ -25,8 +25,8 @@
 
 ## Autoscaling
 
-1. [Karpenter](https://github.com/ntu-ce8-project/eks-infra/wiki/karpenter)
 1. [Horizontal Pod Autoscaler](https://github.com/ntu-ce8-project/eks-infra/wiki/hpa)
+1. [Karpenter](https://github.com/ntu-ce8-project/eks-infra/wiki/karpenter)
 
 ## Miscellaneous
 
