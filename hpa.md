@@ -72,6 +72,12 @@ kubectl run load-generator \
   --restart=Never -- -c 10 -q 5 -z 60m http://ui.shop-staging.svc
 ```
 
-Running `hey` load generator before imposing any resource limits. We see that the CPU usage is at 400m.
+Running `hey` load generator before imposing any resource limits. We see that the CPU usage is at 400m. This is why we have to limit the CPU resource to just 250m so that we can trigger additional pods to share the load.
 
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/7906767c-28ea-478a-b7ac-27bdfdbef130" />
+
+## Autoscaling with HPA
+
+We can clearly see the CPU utilization percentage increasing as the load increases and HPA responding by scaling up the pods from 1 to 3 and eventually to 4. And once we kill the load generator the utilization decreases and the pods also scale down accordingly.
+
+<img width="575" alt="image" src="https://github.com/user-attachments/assets/bcc9a356-577a-4a69-b863-232abc2eac72" />
