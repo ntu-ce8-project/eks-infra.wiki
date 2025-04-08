@@ -28,11 +28,12 @@ This checklist is used to ensure we have everything set up for the demo day.
 
 ### Monitoring
 
-- [ ] [WIP] Check that metrics are being captured in Grafana Cloud dashboard when load tested
+- [x] Check that metrics are being captured in Grafana Cloud dashboard when load tested
 
 ### Autoscaling
 
-- [ ] [WIP] Check that autoscaling is working when load tested
+- [x] Check that HPA is working when load tested
+- [x] Check that Karpenter is working when load tested
 
 ## Showcase
 
@@ -40,7 +41,7 @@ Items to showcase live on demo day. Fallback to screenshots if live demo fails.
 
 - Show k9s and Headlamp
 - Show the app
-- Show Grafana Cloud
+- Show Grafana Cloud dashboards
 - Show load testing with data points and autoscaling
 
 ## Demo of HPA
@@ -48,7 +49,13 @@ Items to showcase live on demo day. Fallback to screenshots if live demo fails.
 Run this command to show the current replicas for the `ui`.
 
 ```sh
-kubectl get hpa ui -n ui --watch
+kubectl get hpa ui -n shop --watch
+```
+
+Check that you can reach the shop frontend.
+
+```sh
+kubectl exec netshoot -- curl http://ui.shop.svc
 ```
 
 Generate load on the `ui`.
@@ -56,7 +63,7 @@ Generate load on the `ui`.
 ```sh
 kubectl run load-generator \
   --image=williamyeh/hey:latest \
-  --restart=Never -- -c 10 -q 5 -z 60m http://ui.ui.svc/home
+  --restart=Never -- -c 10 -q 5 -z 60m http://ui.shop.svc
 ```
 
 Kill the load generator.
