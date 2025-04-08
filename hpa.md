@@ -16,7 +16,7 @@ We can check the resource limits.
 kubectl describe deploy ui -n shop-staging
 ```
 
-| Before imposing resource limits on `ui` | After imposing resource limits on `ui` |
+| Before imposing resource limits | After imposing resource limits |
 | -- | -- |
 | <img width="249" alt="image" src="https://github.com/user-attachments/assets/932886d6-90ef-405c-b752-43f63169e732" /> | <img width="533" alt="image" src="https://github.com/user-attachments/assets/cdf31621-37e5-47ea-ab8c-ad5985d868ac" /> |
 
