@@ -8,6 +8,19 @@
 - We set a CPU utilization percentage limit of 80% (200m) on the Horizontal Pod Autoscaler for the frontend.
 - We sit back, sip some tea, and watch the magic unfold.
 
+## Setting resource limits
+
+We can check the resource limits.
+
+```sh
+kubectl describe deploy ui -n shop-staging
+```
+
+| Before imposing resource limits on `ui` | After imposing resource limits on `ui` |
+| -- | -- |
+| <img width="249" alt="image" src="https://github.com/user-attachments/assets/932886d6-90ef-405c-b752-43f63169e732" /> | <img width="533" alt="image" src="https://github.com/user-attachments/assets/cdf31621-37e5-47ea-ab8c-ad5985d868ac" /> |
+
+
 ## Fully qualified domain name (FQDN)
 
 Each service on the Kubernetes cluster has its own FQDN. This allows us to reach the pod from withint the cluster itself. The format for the FQDN is `http://<service-name>.<namespace>.svc`. Therefore, the frontend can be reached from `http://ui.shop-staging.svc` (in staging) or `http://ui.shop.svc` (in production).
@@ -32,19 +45,9 @@ Running `hey` load generator before imposing any resource limits. We see that th
 
 <img width="574" alt="image" src="https://github.com/user-attachments/assets/7906767c-28ea-478a-b7ac-27bdfdbef130" />
 
-We can check the resource limits.
 
-```sh
-kubectl describe deploy ui -n shop-staging
-```
 
-Before imposing resource limits on `ui`.
 
-<img width="249" alt="image" src="https://github.com/user-attachments/assets/932886d6-90ef-405c-b752-43f63169e732" />
-
-After imposing resource limits on `ui`.
-
-<img width="533" alt="image" src="https://github.com/user-attachments/assets/cdf31621-37e5-47ea-ab8c-ad5985d868ac" />
 
 Before deploying HPA
 
