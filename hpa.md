@@ -22,7 +22,7 @@ kubectl describe deploy ui -n shop-staging
 
 ## Configure HPA for the frontend
 
-| Before deploying HPA | after deploying HPA |
+| Before configuring HPA | After configuring HPA |
 | -- | -- |
 | <img width="573" alt="Image" src="https://github.com/user-attachments/assets/206596f8-48e5-4cb1-b053-effbb60f9a3c" /> | <img width="646" alt="image" src="https://github.com/user-attachments/assets/6d008c01-a093-44f3-b96a-da9ffecdf7c1" /> |
 
