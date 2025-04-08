@@ -34,7 +34,7 @@ Checking the CPU and memory utilization for each node.
 kubectl top node
 ```
 
-Check the CPU and memorty utilization for each pod in the `shop-staging` namespace
+Check the CPU and memory utilization for each pod in the `shop-staging` namespace
 
 ```sh
 kubectl top pod <pod-name> -n shop-staging
@@ -44,7 +44,7 @@ kubectl top pod <pod-name> -n shop-staging
 | -- | -- |
 | <img width="704" alt="image" src="https://github.com/user-attachments/assets/4d321fd3-4bb5-47f2-8bdf-01ab3088aeb0" /> | <img width="575" alt="image" src="https://github.com/user-attachments/assets/2afe6d99-6af7-4a9b-8ead-91a1b6cbf578" /> |
 
-Drilldown to just the `ui` pod.
+We can also drill down to just a specific `ui` pod.
 
 ```sh
 kubectl top pod <pod-name> -n shop-staging
