@@ -11,6 +11,8 @@ Some good examples are:
 1. [#17](https://github.com/ntu-ce8-project/eks-infra/issues/17) - see how we worked through SSL cert rate limits.
 1. [#21](https://github.com/ntu-ce8-project/eks-infra/issues/21) - found an issue with pod limits on worker nodes.
 
+We created and [resolved over 30 issues](https://github.com/ntu-ce8-project/eks-infra/issues?q=is%3Aissue%20state%3Aclosed) throughout this project which serves as our learning journey. We can look back at what issues we encountered and how we managed to resolve them. 
+
 | screenshots | screenshots |
 | -- | -- |
 | <img width="938" alt="image" src="https://github.com/user-attachments/assets/5c89f4f7-19ea-465b-a9e0-6c5fbf87edac" /> | <img width="940" alt="image" src="https://github.com/user-attachments/assets/8965137c-2078-41e2-81a2-bf14d79a716e" /> |
