@@ -22,7 +22,11 @@
 1. [Load testing](https://github.com/ntu-ce8-project/eks-infra/wiki/load-testing)
 1. [Monitoring](https://github.com/ntu-ce8-project/eks-infra/wiki/monitoring)
 1. [Alerts](https://github.com/ntu-ce8-project/eks-infra/wiki/alerts)
-1. [Autoscaling](https://github.com/ntu-ce8-project/eks-infra/wiki/autoscaling)
+
+## Autoscaling
+
+1. [Karpenter](https://github.com/ntu-ce8-project/eks-infra/wiki/)
+1. [Horizontal Pod Autoscaler](https://github.com/ntu-ce8-project/eks-infra/wiki/hpa)
 
 ## Miscellaneous
 
