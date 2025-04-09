@@ -1,3 +1,5 @@
+<img width="852" alt="image" src="https://github.com/user-attachments/assets/e570f020-7c1d-4685-a695-cbdb1c6f269f" />
+
 # Capstone Project - CE8 Group 1
 
 ## Introduction
