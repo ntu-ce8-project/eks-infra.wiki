@@ -1,6 +1,9 @@
 # Monitoring
 
-## Grafana dashboards
+## Kubernetes dashboard
+<img width="1236" alt="image" src="https://github.com/user-attachments/assets/85e2e46e-4817-4c41-b5b9-8d3916000f7d" />
+
+## Grafana dashboard
 
 <img width="2241" alt="image" src="https://github.com/user-attachments/assets/988c817d-c9c9-4ed0-b057-7de20f80d40d" />
 
