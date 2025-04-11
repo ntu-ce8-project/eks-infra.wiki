@@ -63,7 +63,8 @@ This also allows us to avoid the one fail all fail situation. For example, even 
 
 ### Deploy shop for staging or production
 
-<img width="337" alt="image" src="https://github.com/user-attachments/assets/04aaebe1-4fd2-41d3-a220-b2f36c91d985" />
+<img width="338" alt="image" src="https://github.com/user-attachments/assets/d8bcf6f3-e2db-462c-b78d-7b4496e4969a" />
+
 
 ### Dynamic workflow name with `run-name`
 
