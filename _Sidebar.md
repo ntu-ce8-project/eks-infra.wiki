@@ -8,7 +8,7 @@
 
 1. [Deployments](https://github.com/ntu-ce8-project/eks-infra/wiki/deployments)
 1. [Certificate issuers](https://github.com/ntu-ce8-project/eks-infra/wiki/certificates)
-1. [Not completed - Node limits in cluster](https://github.com/ntu-ce8-project/eks-infra/wiki/limits)
+1. [WIP - Node limits in cluster](https://github.com/ntu-ce8-project/eks-infra/wiki/limits)
 1. [Architecture](https://github.com/ntu-ce8-project/eks-infra/wiki/architecture)
 
 ## Application
