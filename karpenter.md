@@ -26,4 +26,23 @@ We are also able to control the capacity (e.g. on-demand vs spot) and instance (
 
 ![nodeclass](https://github.com/user-attachments/assets/4d3893ff-6591-46c3-8966-ad847b08803a)
 
+## Karpenter provisioning nodes
+
+In the initial state, we have 4 nodes in the cluster with capacity for one extra pod: 
+
+![431640617-ad0aafc7-07f8-4d30-9db8-5ec2c3053d9d](https://github.com/user-attachments/assets/c1472ace-1b78-41f2-8d4b-1edc07f7c04a)
+
+When there are unschedulable pods by HPA in response to the node generator, Karpenter will evaluate if these pods can be scheduled and provision additional nodes if they fit Karpenter's criteria:
+
+![431642744-0fbd2523-dccf-43b0-9ac4-a837ee3c3d1b](https://github.com/user-attachments/assets/ab7bd9a8-4df3-414b-8ee3-1a7a72ba4128)
+
+ 
+## Karpenter consolidating nodes
+
+Once the load generator pod is deleted, HPA triggers scale in of the ui deployment replica pods. Karpenter will respond by removing the excess capacity so only an optimum number of nodes are provisioned:
+
+![431640617-ad0aafc7-07f8-4d30-9db8-5ec2c3053d9d](https://github.com/user-attachments/assets/b54fb14b-b111-468c-8221-e0cf23699f78)
+
+
+
 
