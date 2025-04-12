@@ -1,5 +1,9 @@
 # Demo day
 
+## Slide deck
+
+<iframe src="https://docs.google.com/presentation/d/e/2PACX-1vTMclgvtqjOGqXTai60vaI9ORleg5HHjL73u8lBNbqzfJ46VZ1nfzTGstDB93ewIuiQ55Ylkst00hxh/pubembed?start=true&loop=true&delayms=1000" frameborder="0" width="960" height="569" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
+
 ## Checklist
 
 This checklist is used to ensure we have everything set up for the demo day.
