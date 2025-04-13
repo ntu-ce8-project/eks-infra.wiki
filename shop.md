@@ -1,5 +1,7 @@
 # Online retail store
 
+The sample retail shop app we deploy here is based on the [AWS Containers Retail Sample](https://github.com/aws-containers/retail-store-sample-app) designed to illustrate various concepts related to containers on AWS.
+
 ## Screenshots
 
 | homepage | catalog |
