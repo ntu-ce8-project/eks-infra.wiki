@@ -8,6 +8,8 @@ For Karpenter to work in this demo, we need the EKS cluster to create unschedula
 
 ## Introduction
 
+![karpenter drawio](https://github.com/user-attachments/assets/babd335f-5f70-4335-ad65-aa8205fa96df)
+
 - The Karpenter Autoscaler requires the necessary permissions, policies, roles and interruption queues (if required) to be set. This is done in Terraform by the karpenter module.
 - Once the EKS cluster is up, we further configure Karpenter with helm.
 - Important to allow Karpenter provisioned nodes to connect to the EKS cluster. Done by updating aws-auth with the appropriate role created in Terraform.
