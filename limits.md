@@ -22,7 +22,7 @@ A limitation on the number of private IPv4 address will also affect the number o
 
 You can also see a list for all instance types [here](https://github.com/awslabs/amazon-eks-ami/blob/main/templates/shared/runtime/eni-max-pods.txt).
 
-Formula: `n * (m - 1) + 2`
+Formula: `n * (m - 1) + 2` – where `n` is the number of network interfaces and `m` is the number of IPv4 addresses per interface.
 
 ### `t2.micro`
 * `n = 2`
