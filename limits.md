@@ -1,3 +1,9 @@
+
+There exists IP address limits in each instance type. 
+
+<img width="1591" alt="image" src="https://github.com/user-attachments/assets/23c2c23c-f3f1-4497-bd02-a68cc0a9544d" />
+
+
 Document this interesting case when we reached the max pods in the cluster and how we overcame it. See [#21](https://github.com/ntu-ce8-project/eks-infra/issues/21) for details.
 
 https://docs.aws.amazon.com/eks/latest/userguide/choosing-instance-type.html#determine-max-pods 
