@@ -20,6 +20,8 @@ A limitation on the number of private IPv4 address will also affect the number o
 
 ## How many pods can each worker node have?
 
+You can also see a list for all instance types [here](https://github.com/awslabs/amazon-eks-ami/blob/main/templates/shared/runtime/eni-max-pods.txt).
+
 Formula: `n * (m - 1) + 2`
 
 ### `t2.micro`
