@@ -29,3 +29,8 @@ We define milestones to help ensure we are on track to completing the project ob
 
 <img width="1238" alt="image" src="https://github.com/user-attachments/assets/55eec106-6697-47b0-8866-2b57fe7b5885" />
 
+## Roadmap
+
+We can view the roadmap to see how far we are from the deadline.
+
+<img width="1663" alt="image" src="https://github.com/user-attachments/assets/7c42c03c-2b58-48ce-ae9b-a33914c62d7f" />
