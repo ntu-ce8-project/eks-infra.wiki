@@ -50,6 +50,18 @@ Items to showcase live on demo day. Fallback to screenshots if live demo fails.
 
 ## Demo of HPA
 
+Show number of nodes in the cluster.
+
+```sh
+kubectl get nodes | wc -l
+```
+
+Show number of pods in the cluster.
+
+```sh
+kubectl get pods --all-namespaces | wc -l
+```
+
 Run this command to show the current replicas for the `ui`.
 
 ```sh
