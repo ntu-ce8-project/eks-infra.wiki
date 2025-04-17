@@ -50,28 +50,28 @@ Items to showcase live on demo day. Fallback to screenshots if live demo fails.
 
 ## Demo of HPA
 
-Show number of nodes in the cluster.
+Show nodes in the cluster.
 
 ```sh
-kubectl get nodes | wc -l
+kubectl get nodes
 ```
 
-Show number of pods in the cluster.
+Show all the pods in the cluster.
 
 ```sh
-kubectl get pods --all-namespaces | wc -l
+kubectl get pods -n shop-prod
 ```
 
 Run this command to show the current replicas for the `ui`.
 
 ```sh
-kubectl get hpa ui -n shop --watch
+kubectl get hpa ui -n shop-prod --watch
 ```
 
 Check that you can reach the shop frontend.
 
 ```sh
-kubectl exec netshoot -- curl http://ui.shop.svc
+kubectl exec netshoot -- curl http://ui.shop-prod.svc
 ```
 
 Generate load on the `ui`.
@@ -79,7 +79,7 @@ Generate load on the `ui`.
 ```sh
 kubectl run load-generator \
   --image=williamyeh/hey:latest \
-  --restart=Never -- -c 10 -q 5 -z 60m http://ui.shop.svc
+  --restart=Never -- -c 10 -q 5 -z 60m http://ui.shop-prod.svc
 ```
 
 Kill the load generator.
