@@ -2,6 +2,8 @@
 
 [![asciicast](https://asciinema.org/a/y8is4vDSkKsEBqUnM8uOSqBVM.svg)](https://asciinema.org/a/y8is4vDSkKsEBqUnM8uOSqBVM)
 
+[![asciicast](https://asciinema.org/a/y8is4vDSkKsEBqUnM8uOSqBVM.svg)](https://asciinema.org/a/y8is4vDSkKsEBqUnM8uOSqBVM)
+
 [![asciicast](https://asciinema.org/a/A2u7MZFmNdVWRD3IoyATfGniI.svg)](https://asciinema.org/a/A2u7MZFmNdVWRD3IoyATfGniI)
 
 ## Slide deck
