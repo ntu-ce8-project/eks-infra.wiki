@@ -1,5 +1,5 @@
 # Demo day
-
+[![asciicast](https://asciinema.org/a/y8is4vDSkKsEBqUnM8uOSqBVM.svg)](https://asciinema.org/a/y8is4vDSkKsEBqUnM8uOSqBVM)
 [![asciicast](https://asciinema.org/a/9CN4uGlbPqxhVTspJKZMBem5X.svg)](https://asciinema.org/a/9CN4uGlbPqxhVTspJKZMBem5X)
 
 ## Slide deck
